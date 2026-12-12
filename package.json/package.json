@@ -1,0 +1,11 @@
+{
+  "name": "unicodekruti",
+  "version": "0.1.0",
+  "description": "Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com",
+  "main": "index.js",
+  "homepage": "https://unicodekruti.com/",
+  "repository": {"type": "git", "url": "https://github.com/doc-jawwad/unicodekruti-js.git"},
+  "author": "Jawwad Ahmad",
+  "license": "MIT",
+  "keywords": ["krutidev", "unicode", "hindi", "devanagari", "font-converter"]
+}
