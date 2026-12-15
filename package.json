@@ -1,6 +1,6 @@
 {
   "name": "unicodekruti",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Convert Hindi text between Unicode and KrutiDev 010. Free online converter at unicodekruti.com",
   "main": "index.js",
   "homepage": "https://unicodekruti.com/",
